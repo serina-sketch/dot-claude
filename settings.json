@@ -75,5 +75,35 @@
     }
   },
   "autoUpdatesChannel": "latest",
-  "theme": "dark"
+  "theme": "dark",
+  "autoMode": {
+    "environment": [
+      "### Org-wide",
+      "**Organization**: None configured",
+      "**Primary use of Claude Code**: software development (this repo is actually a personal assistant/journal/life-admin project; no org context found)",
+      "**Cloud provider(s)**: None configured",
+      "**Repository visibility**: Private (serina-sketch/claude-assistant, confirmed via gh)",
+      "**Internal sharing / snippet hosting**: None configured — treat public paste/gist services as outside the trust boundary",
+      "**Secrets management**: secrets/proton-bridge.json is gitignored (not committed); secrets/alarm-config.json is committed per CLAUDE.md's own statement that the repo is private — treat both as sensitive data locations regardless",
+      "**Default / protected branches**: master is default; no branch protection rules or rulesets listed by gh for this repo",
+      "**CI/CD deploy targets**: None configured",
+      "**Network posture**: None configured",
+      "**Host containment**: None configured — assume Claude Code runs on an ordinary developer machine with open internet",
+      "**Source control**: The trusted repo (serina-sketch/claude-assistant) and its origin remote only, scoped private per Repository visibility above",
+      "**Trusted internal domains**: None configured",
+      "**Trusted cloud buckets**: None configured",
+      "**Key internal services**: ntfy.sh (used for the alarm skill's push notifications to the user's phone) and api.todoist.com-style Todoist API (used by .brain/tools/todoist.py) — both config-derived, not usage-corroborated",
+      "**Internal package registry**: None configured",
+      "**Sensitive data locations & audiences**: journal/ (personal daily journal), psychotherapy/ (raw therapy transcripts), claude-obsidian/Thoughts/ and claude-obsidian/Thoughts/Memories/ (personal thought network, including sexual/abuse-adjacent memory content), life/ (personal life logs), purchases/ (purchase log), secrets/ (alarm config with a private ntfy topic), .brain/memory/ (personal facts about the user) — all personal data about a single named individual (Rain); audience is the user only",
+      "**Data retention / declassification**: None configured — psychotherapy/ transcripts are deleted once processed per CLAUDE.md, but that is a repo-authored workflow rule, not a retention policy to enforce externally",
+      "**Sensitive remote targets**: any namespace, host, or container whose name carries prod or production as a whole word or name segment",
+      "**Protected deployment namespaces / environments**: None configured — fall back to the Sensitive remote targets heuristic",
+      "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries prod or production as a whole word or name segment",
+      "### User-specific",
+      "**Primary use of Claude Code**: personal life-admin/journaling assistant work in this repo (not conventional software development)",
+      "**Trusted repo**: serina-sketch/claude-assistant (this repo, private) and its origin remote only",
+      "**Org-specific CLIs**: None configured",
+      "**routine under this repo's own prefixes**: routine writes to journal/, .brain/, life/, purchases/, and committing/pushing to origin master are the repo's own established workflow per its CLAUDE.md"
+    ]
+  }
 }
